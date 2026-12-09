@@ -2,7 +2,9 @@
 
 All notable changes to `packstub/filament-kanban` are documented in this file.
 
-## Unreleased
+## 1.1.0 - 2026-12-09
+
+- French translations
 
 ## 1.0.0 - 2026-11-25
 
